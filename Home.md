@@ -1,1 +1,4 @@
-Welcome to the flowdock-git-hook wiki!
+Service specific instructions:
+
+* [[Gitlab]]
+* [[Redmine]]
